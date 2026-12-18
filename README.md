@@ -13,6 +13,14 @@ It unifies three existing projects by Anderson Fernando Domingos
 | `delivery-delay-prediction` | scikit-learn HistGradientBoosting, temporal validation, ROC-AUC 0.8395, FastAPI `/predict` | The risk idea here — but as a small, transparent heuristic scorer (documented weights), NOT a copy of the ML model |
 | `logistics-operations-api` | Java 21 / Spring Boot 4, delivery tracking + incidents, Docker | The domain here: deliveries, incidents, and operations — re-implemented in Python/FastAPI as the agent's tools |
 
+
+## Recruiter snapshot
+
+- **Role fit:** AI Engineer / Senior Software Engineer moving into applied AI.
+- **Proof in this repo:** Python/FastAPI, RAG over runbooks with citations, transparent agent trace, automation rules, deterministic/no-LLM default and optional LLM provider.
+- **Measured locally:** 15 tests; Hit@1 1.00 and Recall@3 1.00 on 8 fixed questions.
+- **Honest scope:** synthetic data, heuristic risk scorer, in-memory incident drafts; not presented as production ML or as employment experience.
+
 ## Problem
 
 A logistics operator gets a late delivery, a Kafka lag alert, or a
@@ -175,6 +183,13 @@ Agent scenario: DEL-1001 — PASS
    point for a Java Senior profile.
 6. Human approval before any incident is sent to a customer or an
    external system (drafts today are drafts on purpose).
+
+
+## Interview pitch
+
+> This is an AI operations agent for logistics. It checks delivery risk, retrieves the relevant runbook with RAG and citations, proposes an action plan and creates an incident draft only when rules require it. I kept the default deterministic and extractive, so answers are traceable to sources; an LLM provider is optional. Evaluation uses fixed questions, with Hit@1 and Recall@3 at 1.00 on that small set.
+
+**Como apresento em português:** “Esse agente verifica risco, busca o runbook com RAG e citação, propõe plano e só cria rascunho de incidente quando a regra manda. Sem LLM por padrão, para a resposta ser rastreável. Python/FastAPI/RAG aqui são prova de projeto público, não cargo anterior.”
 
 ## License
 
